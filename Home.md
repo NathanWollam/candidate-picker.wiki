@@ -1,7 +1,9 @@
 Welcome to the candidate-picker wiki!
 
-Project Summary:
+## Project Summary:
 
-Features:
+## Features:
 
-Lessons Learned:
+## Lessons Learned:
+
+1. Creating the Architecture Design Artifacts is the first step in creating a completely new project
