@@ -4,4 +4,6 @@ Begin at [Market Analysis Wiki](https://github.com/olsonnathan/candidate-picker/
 
 ## Project Summary
 
+* Requirements are captured in stories within the project boards
+
 ## Features
