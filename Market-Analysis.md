@@ -4,6 +4,8 @@
 
 # [Ideal](https://ideal.com/)
 
+# [ZipRecruiter](https://www.ziprecruiter.com/enterprise)
+
 # [Capterra Software Reviews](https://www.capterra.com/recruiting-software/)
 
 ## Summary
@@ -19,4 +21,4 @@ What is Recruiting Software?
 
 Capterra Most Reviewed: [ZipRecruiter](https://www.ziprecruiter.com/enterprise)
 
-Capterra Highest Rated: [Hiya](https://hiyaapp.com.au/) `Only 10 reviews`
+~~Capterra Highest Rated: [Hiya](https://hiyaapp.com.au/) `Only 10 reviews`~~
