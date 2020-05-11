@@ -2,10 +2,10 @@ Welcome to the candidate-picker wiki!
 
 Begin at [Market Analysis Wiki](https://github.com/olsonnathan/candidate-picker/wiki/Market-Analysis)
 
-## Project Summary:
+## Project Summary
 
-## Features:
+## Features
 
-## Lessons Learned:
+## Lessons Learned
 
 1. Creating the Architecture Design Artifacts is the first step in creating a completely new project
