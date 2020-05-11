@@ -27,7 +27,7 @@ Capterra Most Reviewed: [ZipRecruiter](https://www.ziprecruiter.com/enterprise)
 
 * Assessments
 * Background Screening
-* CRM
+* CRM: Customer Relationship Management
 * Interaction Tracking
 * Interview Management
 * Job Posting
