@@ -26,7 +26,7 @@
 
 Capterra is a software comparison tool I used to identify all of the current Recruiting Software available on the market. `found 372 results`
 
-What is Recruiting Software?
+Recruiting Software defined by Capterra
 * Recruiting software helps recruiting, staffing and hiring agencies manage their operations by maintaining a database of applicant and job information.
 
 **[Capterra Listing of Known Recruiting Software](https://www.capterra.com/recruiting-software/)**
