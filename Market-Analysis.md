@@ -1,24 +1,26 @@
-# [Breezy](https://breezy.hr/)
+# Analyzed Software
 
-# [Bullhorn](https://www.bullhorn.com/)
+## [Breezy](https://breezy.hr/)
 
-# [Harver](https://harver.com/)
+## [Bullhorn](https://www.bullhorn.com/)
 
-# [Ideal](https://ideal.com/)
+## [Harver](https://harver.com/)
 
-# [Indeed](https://www.indeed.com/)
+## [Ideal](https://ideal.com/)
 
-# [Jobvite](https://www.jobvite.com/)
+## [Indeed](https://www.indeed.com/)
 
-# [Lever](https://www.lever.co/)
+## [Jobvite](https://www.jobvite.com/)
 
-# [Pinpoint](https://www.pinpointhq.com/features/hire/)
+## [Lever](https://www.lever.co/)
 
-# [ZipRecruiter](https://www.ziprecruiter.com/enterprise)
+## [Pinpoint](https://www.pinpointhq.com/features/hire/)
 
-# [Zoho](https://www.zoho.com/recruit/)
+## [ZipRecruiter](https://www.ziprecruiter.com/enterprise)
 
-# [Capterra Software Reviews](https://www.capterra.com/recruiting-software/)
+## [Zoho](https://www.zoho.com/recruit/)
+
+# Capterra Software Reviews
 
 ## Summary
 
