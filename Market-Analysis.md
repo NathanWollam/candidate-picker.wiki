@@ -22,3 +22,17 @@ What is Recruiting Software?
 Capterra Most Reviewed: [ZipRecruiter](https://www.ziprecruiter.com/enterprise)
 
 ~~Capterra Highest Rated: [Hiya](https://hiyaapp.com.au/) `Only 10 reviews`~~
+
+## Capterra Identified Features
+
+* Assessments
+* Background Screening
+* CRM
+* Interaction Tracking
+* Interview Management
+* Job Posting
+* Job Requisition
+* Onboarding
+* Reference Checking
+* Resume Parsing
+* Self Service Portal
