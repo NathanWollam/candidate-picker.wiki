@@ -1,10 +1,22 @@
-# [Pinpoint](https://www.pinpointhq.com/features/hire/)
+# [Breezy](https://breezy.hr/)
+
+# [Bullhorn](https://www.bullhorn.com/)
 
 # [Harver](https://harver.com/)
 
 # [Ideal](https://ideal.com/)
 
+# [Indeed](https://www.indeed.com/)
+
+# [Jobvite](https://www.jobvite.com/)
+
+# [Lever](https://www.lever.co/)
+
+# [Pinpoint](https://www.pinpointhq.com/features/hire/)
+
 # [ZipRecruiter](https://www.ziprecruiter.com/enterprise)
+
+# [Zoho](https://www.zoho.com/recruit/)
 
 # [Capterra Software Reviews](https://www.capterra.com/recruiting-software/)
 
@@ -16,12 +28,6 @@ What is Recruiting Software?
 * Recruiting software helps recruiting, staffing and hiring agencies manage their operations by maintaining a database of applicant and job information.
 
 **[Capterra Listing of Known Recruiting Software](https://www.capterra.com/recruiting-software/)**
-
-### Notable Mentions:
-
-Capterra Most Reviewed: [ZipRecruiter](https://www.ziprecruiter.com/enterprise)
-
-~~Capterra Highest Rated: [Hiya](https://hiyaapp.com.au/) `Only 10 reviews`~~
 
 ## Capterra Identified Features
 
